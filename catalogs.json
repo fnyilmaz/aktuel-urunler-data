@@ -1,6 +1,6 @@
 {
-  "version": 405,
-  "lastUpdated": "2026-11-28T16:23:51.873Z",
+  "version": 406,
+  "lastUpdated": "2026-11-29T11:24:31.292Z",
   "markets": [
     {
       "id": "bim",
@@ -20,7 +20,7 @@
       "logoUrl": "https://cdn2.a101.com.tr/dbmk89vnr/CALL/Image/get/dikey-kapida-logo_256x256.png",
       "category": "Süpermarket",
       "description": "Harca Harca Bitmez",
-      "catalogCount": 1
+      "catalogCount": 0
     },
     {
       "id": "sok",
@@ -150,27 +150,6 @@
             "migros-migroskop-910-p1-29",
             "migros-migroskop-910-p1-30"
           ]
-        }
-      ]
-    },
-    {
-      "id": "a101-rio-gMxymcNksUtjQle6",
-      "marketId": "a101",
-      "title": "25-28 Kasım A101 Artı Fırsatları",
-      "subtitle": "A101 Plus Sadakat & Artı Para Nakit İade Kampanyaları",
-      "badge": "A101 Artı",
-      "startDate": "2026-11-25",
-      "endDate": "2026-11-28",
-      "coverImageUrl": "https://cdn2.a101.com.tr/dbmk89vnr/CALL/Image/get/sb0LWIcfLb_3840x3840.png",
-      "pageCount": 1,
-      "status": "ACTIVE",
-      "isFeatured": true,
-      "pages": [
-        {
-          "pageNumber": 1,
-          "imageUrl": "https://cdn2.a101.com.tr/dbmk89vnr/CALL/Image/get/sb0LWIcfLb_3840x3840.png",
-          "thumbnailUrl": "https://cdn2.a101.com.tr/dbmk89vnr/CALL/Image/get/sb0LWIcfLb_1024x1024.png",
-          "productIds": []
         }
       ]
     }
